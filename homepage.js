@@ -30,14 +30,18 @@ document.addEventListener('DOMContentLoaded', () => {
   const subContent1 = `
     <h3>Murder Masquarade Game Jam Project</h3>
     <ul>
-      <li><strong><a href="https://globalgamejam.org/games/2026/murder-masquerade-0-0">Murder Masquerade</a></strong> is an arcade style game made for Global Game Jam Spring 2026</li>
-      <video controls loop style="width: 90%; height: auto;">
-        <source src="images/MM_Demo.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-      </video>
-      <img class="screenshot" src="images/murderImage1.PNG" alt="Title Screenshot">
-      <img class="screenshot" src="images/murderImage2.PNG" alt="Gameplay Screenshot">
-      <img class="screenshot" src="images/murderImage3.PNG" alt="Win Screenshot">
+      <div style="position: relative; padding-bottom: 56.25%; height: 0; margin: 1rem 0;">
+     <iframe
+     src="https://www.youtube.com/embed/BQIDvmnW6Sc"
+    title="Murder Masquerade Demo"
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; border-radius: 12px;"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen
+  ></iframe>
+</div>
+      <img class="screenshot" src="images/murderImage1.png" alt="Title Screenshot">
+      <img class="screenshot" src="images/murderImage2.png" alt="Gameplay Screenshot">
+      <img class="screenshot" src="images/murderImage3.png" alt="Win Screenshot">
     </ul>
   `;
 
@@ -45,10 +49,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const subContent2 = `
     <h3>Constellation Vizualizer</h3>
     <ul>
-      <li><strong><a href="https://vlvanhalsema.itch.io/hashmapvisualizer">This tool</a></strong> made in Processing explains hashmaps to a beginning coder all through stars and constellations. It also includes a sandbox mode which allows the player to create their own constellations with highly customizable stars.</li>
-      <img class="screenshot" src="images/constellationImage1.PNG" alt="Title Screenshot">
-      <img class="screenshot" src="images/constellationImage2.PNG" alt="Tutorial Screenshot">
-      <img class="screenshot" src="images/constellationImage3.PNG" alt="Customization Screenshot">
+      <li><strong><a href="https://vlvanhalsema.itch.io/hashmapvisualizer">Hashmap Visualizer</a></strong> - A tool made in Processing explains hashmaps to a beginning coder all through stars and constellations. It also includes a sandbox mode which allows the player to create their own constellations with highly customizable stars.</li>
+      <img class="screenshot" src="images/constellationImage1.png" alt="Title Screenshot">
+      <img class="screenshot" src="images/constellationImage2.png" alt="Tutorial Screenshot">
+      <img class="screenshot" src="images/constellationImage3.png" alt="Customization Screenshot">
     </ul>
   `;
 
@@ -61,12 +65,12 @@ document.addEventListener('DOMContentLoaded', () => {
     </ul>
   `;
 
-  // subContent4 = Tower Defense (the new first tab)
+  // subContent4 = Tower Defense
   const subContent4 = `
     <h3>Tower Defense Project</h3>
     <ul>
-      <li><strong><a href="#">Project Link</a></strong> - Short description of this project.</li>
-      <img class="screenshot" src="images/placeholderImage1.PNG" alt="Screenshot">
+      <li><strong><a href="https://github.com/VivianVanHalsema/Stealth-Tycoon-TowerDefense-DeckBuilding-DatingSim/tree/main/STTDDDS">Project Link</a></strong> - A tower defense game made in Processing set in a haunted house. Place the scare actors to sufficiently scare your guests and get 5 star ratings! Created with a focus on realtime pathfinding, status effects, and clean, modular code.</li>
+      <img class="screenshot" src="images/placeholderImage1.png" alt="Screenshot">
     </ul>
   `;
 

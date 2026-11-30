@@ -67,17 +67,19 @@ const subContent1 = `
   const subContent4 = `
     <h3>Haunted Havoc</h3>
     <ul>
-      <li><strong><a href="https://github.com/VivianVanHalsema/Stealth-Tycoon-TowerDefense-DeckBuilding-DatingSim/tree/main/STTDDDS">Project Link</a></strong> - A tower defense game made in Processing set in a haunted house. Place the scare actors to sufficiently scare your guests and get 5 star ratings! Created with a focus on realtime pathfinding, status effects, and clean, modular code.</li>
+      <li><strong><a href="https://github.com/VivianVanHalsema/Stealth-Tycoon-TowerDefense-DeckBuilding-DatingSim/tree/main/STTDDDS">Haunted Havoc</a></strong> - A tower defense game made in Processing set in a haunted house. Place the scare actors to sufficiently scare your guests and get 5 star ratings! Created with a focus on realtime pathfinding, status effects, and clean, modular code.</li>
       <div style="position: relative; padding-bottom: 56.25%; height: 0; margin: 1rem 0;">
     <iframe
-      src="https://www.youtube.com/embed/BQIDvmnW6Sc"
-      title="Murder Masquerade Demo"
+      src="https://www.youtube.com/embed/NaY7QLQUGzM"
+      title="Haunted Havoc Showcase"
       style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; border-radius: 12px;"
       referrerpolicy="strict-origin-when-cross-origin"
       allowfullscreen
     ></iframe>
   </div>
-      <img class="screenshot" src="images/placeholderImage1.png" alt="Screenshot">
+      <img class="screenshot" src="images/HauntedHavoc3.png" alt="Title Screenshot">
+      <img class="screenshot" src="images/HauntedHavoc1.png" alt="Gameplay Screenshot">
+      <img class="screenshot" src="images/HauntedHavoc2.png" alt="Breakroom Screenshot">
     </ul>
   `;
 

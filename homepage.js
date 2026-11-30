@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Sub-content definitions
   // subContent1 = Murder Masquerade
-  const subContent1 = `
+const subContent1 = `
   <h3>Murder Masquarade Game Jam Project</h3>
   <p><strong><a href="https://globalgamejam.org/games/2026/murder-masquerade-0-0">Murder Masquerade</a></strong> is an arcade style game made for Global Game Jam Spring 2026</p>
   <div style="position: relative; padding-bottom: 56.25%; height: 0; margin: 1rem 0;">
@@ -54,7 +54,6 @@ document.addEventListener('DOMContentLoaded', () => {
       <img class="screenshot" src="images/ConstellationImage3.png" alt="Customization Screenshot">
     </ul>
   `;
-
   // subContent3 = Other Projects
   const subContent3 = `
     <h3>Other Game Jam Projects</h3>
